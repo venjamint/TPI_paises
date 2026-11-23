@@ -82,3 +82,7 @@ archivos.py: carga y guardado del archivo CSV.
 estadisticas.py: cálculos estadísticos.
 
 datos/paises.csv: conjunto de datos inicial.
+
+
+Enlaces:
+video e informe: https://drive.google.com/drive/folders/12Q8hMKw1BMtPZJdfXpCSXZVFCc5LcrFF?usp=sharing

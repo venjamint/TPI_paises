@@ -33,7 +33,7 @@ def mostrar_menu():
     print("8. Salir")
     print("=======================================")
 ####################################################################   
-#funcion de sub menu para case 4
+#funcion de sub menu para case 5
 def menu_filtros(paises):
 
     while True:
@@ -79,7 +79,7 @@ def menu_filtros(paises):
             case _:
                 print("ERROR: Opción inválida")
 ####################################################################
-#funcion sub menu case 5
+#funcion sub menu case 6
 def menu_ordenamientos(paises):
 
     while True:

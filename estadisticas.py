@@ -5,7 +5,7 @@ def pais_mayor_poblacion(paises):
     if not paises:
         return None
     #devuelve el pais con mayor poblacion
-    return max(paises, key=lambda pais: pais["poblacion"], default =None )
+    return max(paises, key=lambda pais: pais["poblacion"])
 ####################################################################
 def pais_menor_poblacion(paises):
     if not paises:
