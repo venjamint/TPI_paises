@@ -10,7 +10,6 @@ buscar_paises,
 filtrar_por_continente, 
 filtrar_por_poblacion, 
 filtrar_por_superficie,
-normalizar_texto,
 ordenar,
 eliminar_pais )
 #de estadisticas.py

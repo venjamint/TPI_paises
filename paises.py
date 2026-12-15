@@ -18,7 +18,7 @@ def agregar_pais(paises, nombre, poblacion, superficie, continente):
    
     # Verificar que el país no esté registrado
     for pais in paises:
-        if nombre.casefold() == pais["nombre"].casefold():
+        if normalizar_texto(nombre) == normalizar_texto(pais["nombre"]):
             print("ERROR: El país ya se encuentra registrado.")
             return False
 
@@ -78,9 +78,6 @@ def filtrar_por_continente(paises, continente):
     encontrados = []
     #el nombre del continente ingresado se "normaliza"
     continente = normalizar_texto(continente)
-    if not continente:
-         print ("ERROR no se puede ingresar un campo vacio")
-         return encontrados
     #se recorre la lista paises "normalizando" el valor que contiene "continente"
     for pais in paises:
         continente_pais = normalizar_texto(pais["continente"])
@@ -92,15 +89,6 @@ def filtrar_por_continente(paises, continente):
 ####################################################################
 def filtrar_por_poblacion (paises, minimo, maximo):
     encontrados = []
-    try:
-        minimo = int(minimo)
-        maximo = int(maximo)
-    except ValueError:
-        print ("ERROR: Los limites deben ser numeros enteros")
-        return encontrados
-    if minimo < 0 or maximo < 0:
-        print ("ERROR: Los limite no pueden ser negativos") 
-        return encontrados
     if minimo > maximo:
         print("ERROR: El minimo no puede ser mayor al maximo.")
         return encontrados
@@ -112,15 +100,6 @@ def filtrar_por_poblacion (paises, minimo, maximo):
 ####################################################################
 def filtrar_por_superficie (paises, minimo, maximo):
     encontrados = []
-    try:
-        minimo = int(minimo)
-        maximo = int(maximo)
-    except ValueError:
-        print ("ERROR: Los limites deben ser numeros enteros")
-        return encontrados
-    if minimo < 0 or maximo < 0:
-        print ("ERROR: Los limite no pueden ser negativos") 
-        return encontrados
     if minimo > maximo:
         print("ERROR: El minimo no puede ser mayor al maximo.")
         return encontrados
